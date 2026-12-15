@@ -2,7 +2,7 @@
 <h3 align="center">AI Engineering Student · Computer Vision, RAG & Edge AI</h3>
 
 <p align="center">
-  Creative Technologies & AI @ Howest University of Applied Sciences · Kortrijk, Belgium 🇧🇪 · from Koszalin, Poland 🇵🇱
+  Creative Technologies & AI @ Howest University of Applied Sciences ·  Belgium 🇧🇪 · from Poland 🇵🇱
 </p>
 
 ---
@@ -70,11 +70,8 @@ GPIO · I²C · sensors & actuators · BLE UART
 
 ---
 
-### Outside the obvious
 
-I like putting AI where people don't usually put it — most of my project ideas come from equestrian sport, which is how a reinforcement-learning horse ended up in my portfolio. Movement analysis, posture and lameness detection are where I want to take that next.
 
----
 
 ### Reach me
 
